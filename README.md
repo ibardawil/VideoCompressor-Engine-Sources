@@ -1,5 +1,13 @@
 # Video Compressor · FFmpeg engine sources
 
+## Video Compressor 1.0.1 (version code 7)
+
+[Download the complete engine source ZIP](https://github.com/ibardawil/VideoCompressor-Engine-Sources/releases/download/ffmpeg-6.0-c7e210e5-98d33c48/ffmpeg-6.0-c7e210e5-98d33c48.zip) · [Release details and executable hashes](https://github.com/ibardawil/VideoCompressor-Engine-Sources/releases/tag/ffmpeg-6.0-c7e210e5-98d33c48)
+
+The ZIP contains the sources, FFmpeg 6.0 repair patch, build scripts, notices and replacement instructions for the two ARM64 programs. Check the file size of 27,388,799 bytes and SHA-256 `305341f0e337acf4ba7f0f1c67e4cba203adf1e02bea413da0bc04d2c629476f`. Extract the ZIP and follow its README. The automatically generated repository snapshots contain only this guide.
+
+## Earlier edition for Video Compressor 1.0.0
+
 [Download the complete engine source archive (ZIP, 25.9 MiB)](https://github.com/ibardawil/VideoCompressor-Engine-Sources/releases/download/ffmpeg-6.0-07580c76-44882051/ffmpeg-6.0-07580c76-44882051.zip)
 
 This edition corresponds to the two FFmpeg 6.0 command-line programs built for Video Compressor 1.0.0 (version code 1), Android ARM64, API 24 and later. The filename suffix `.so` is used for Android packaging. Each program runs as its own process. The second supports additional input formats and decoders.
